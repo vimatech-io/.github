@@ -16,7 +16,7 @@ as open source.
 
 - [MakeResume](https://makeresume.io) · Build your resume free, then check, translate and download it with Pro · *In production*
 - [Rendevo](https://rendevo.com) · Spend your sales calls on buyers: a qualification step in front of the booking page · *In production*
-- Kyphra · One OpenAI-compatible API to route, control and observe AI workloads · *In development*
+- Kyphra · *In development*
 
 ## Open source
 
