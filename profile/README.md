@@ -1,7 +1,7 @@
 <a href="https://vimatech.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://vimatech.io/github/profile-banner-dark.webp">
-    <img alt="Vimatech: a UK software company that builds, runs and sells its own SaaS products" src="https://vimatech.io/github/profile-banner-light.webp">
+    <img alt="Vimatech: software that does one job well" src="https://vimatech.io/github/profile-banner-light.webp">
   </picture>
 </a>
 
@@ -9,14 +9,13 @@
 
 Vimatech Ltd is a UK software company, registered in England and Wales
 ([Companies House No. 17001986](https://find-and-update.company-information.service.gov.uk/company/17001986)).
-It designs, builds, runs and sells its own SaaS products, and publishes the Laravel packages
-from its codebase as open source.
+It builds and operates its own products, and publishes the Laravel packages behind them
+as open source.
 
 ## Products
 
-- [MakeResume](https://makeresume.io) · Online resume builder: professional templates, eight languages, PDF export · *In production*
-- [Rendevo](https://rendevo.com) · A qualification step in front of the booking page: only prospects who match your criteria can book · *In production*
-- MakeInvoice · Invoicing for freelancers and small businesses facing the European e-invoicing mandates · *In development*
+- [MakeResume](https://makeresume.io) · Build your resume free, then check, translate and download it with Pro · *In production*
+- [Rendevo](https://rendevo.com) · Spend your sales calls on buyers: a qualification step in front of the booking page · *In production*
 - Kyphra · One OpenAI-compatible API to route, control and observe AI workloads · *In development*
 
 ## Open source
