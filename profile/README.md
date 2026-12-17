@@ -30,6 +30,7 @@ MIT-licensed, on GitHub and Packagist. Each one does a single job. The full list
 - [laravel-einvoicing](https://github.com/vimatech-io/laravel-einvoicing) · Peppol BIS 3.0 and EN 16931 e-invoices, generated natively
 - [laravel-quotas](https://github.com/vimatech-io/laravel-quotas) · Feature entitlements and usage quotas, on top of Cashier or standalone
 - [laravel-audit-log](https://github.com/vimatech-io/laravel-audit-log) · Append-only, tenant-aware audit log: who did what, to which record, in which tenant
+- [laravel-comments](https://github.com/vimatech-io/laravel-comments) · Comments and internal notes on any Eloquent model, internal by default
 
 Experimental: [WarpPHP](https://github.com/vimatech-io/WarpPHP) · A Rust-powered PHP compiler exploring native binaries and LLVM
 
